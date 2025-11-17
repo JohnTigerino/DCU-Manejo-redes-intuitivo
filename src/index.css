@@ -1,0 +1,8 @@
+/* index.css limpio, sin estilos que muevan el layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
